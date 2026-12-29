@@ -30,22 +30,18 @@ API RESTful que realiza o **matchmaking inteligente** entre voluntários e oport
 
 ### Passos
 
-1. **Clone ou crie a pasta do projeto:**
+1. **Clone o repositório:**
 ```bash
-mkdir conecta-causa-api
+git clone https://github.com/Luizsilvah/conecta-causa-api.git
 cd conecta-causa-api
 ```
 
-2. **Crie o arquivo `server.js`** com o código da API
-
-3. **Crie o arquivo `package.json`** com as dependências
-
-4. **Instale as dependências:**
+2. **Instale as dependências:**
 ```bash
 npm install
 ```
 
-5. **Execute o servidor:**
+3. **Execute o servidor:**
 ```bash
 npm start
 ```

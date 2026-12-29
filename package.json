@@ -15,7 +15,7 @@
     "rest",
     "matchmaking"
   ],
-  "author": "Seu Nome",
+  "author": "Luiz Henrique Silva Ramos Cerqueira",
   "license": "MIT",
   "dependencies": {
     "express": "^4.18.2",
